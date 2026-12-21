@@ -8,7 +8,7 @@ Code for the studies of the [Center for Climate and Resilience Research (CR2)](h
 |---|---|---|---|
 | 2025 | [arimax-wildfire-pm25](https://github.com/CR2-Wildfire-Health-Research/arimax-wildfire-pm25) | ARIMAX estimation of the wildfire-attributable fraction of PM<sub>2.5</sub> in Viña del Mar, 2019–2024 | Manuscript |
 | 2025 | [its-wildfire-outpatient](https://github.com/CR2-Wildfire-Health-Research/its-wildfire-outpatient) | Interrupted time series of scheduled outpatient visits in the Bupa network (Valparaíso and Santiago) | Manuscript |
-| 2026 | its-wildfire-ed-hosp | Interrupted time series, risk profiles and heterogeneity of emergency visits and hospitalizations at Clínica Bupa Reñaca | Report (private) |
+| 2026 | [its-wildfire-ed-hosp](https://github.com/CR2-Wildfire-Health-Research/its-wildfire-ed-hosp) | Interrupted time series, risk profiles and heterogeneity of emergency visits and hospitalizations at Clínica Bupa Reñaca | Report (private) |
 | 2026 | its-wildfire-ed-public | Interrupted time series of emergency visits in the public health network | Report (private) |
 
 ## Reports
