@@ -50,7 +50,11 @@ Healthcare records belong to the participating healthcare providers and contain 
 
 ## Team
 
-Estela Blanco, Francisca Vásquez-Estay, Karla Yohannessen, Valentina Aguayo, Ismael Bravo Rodríguez, Nimsi Pastén and Francisca Vásquez, with collaborators from Bupa Chile and the University of California, San Diego.
+**Principal investigators:** Estela Blanco and Karla Yohannessen
+
+**Associate researchers:** Valentina Aguayo, Ismael Bravo, Nimsi Pastén and Francisca Vásquez-Estay
+
+With collaborators from Bupa Chile and the University of California, San Diego.
 
 ## Funding
 
