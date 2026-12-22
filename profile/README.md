@@ -9,7 +9,7 @@ Code for the studies of the [Center for Climate and Resilience Research (CR2)](h
 | 2025 | [arimax-wildfire-pm25](https://github.com/CR2-Wildfire-Health-Research/arimax-wildfire-pm25) | ARIMAX estimation of the wildfire-attributable fraction of PM<sub>2.5</sub> in Viña del Mar, 2019–2024 | Manuscript |
 | 2025 | [its-wildfire-outpatient](https://github.com/CR2-Wildfire-Health-Research/its-wildfire-outpatient) | Interrupted time series of scheduled outpatient consultations in the Bupa network (Valparaíso and Santiago) | Manuscript |
 | 2026 | [its-wildfire-ed-hosp](https://github.com/CR2-Wildfire-Health-Research/its-wildfire-ed-hosp) | Interrupted time series, risk profiles and heterogeneity of emergency visits and hospitalizations at a private hospital in Viña del Mar | Report (private) |
-| 2026 | its-wildfire-ed-public | Interrupted time series of emergency visits in the public health network | Report (private) |
+| 2026 | [its-wildfire-ed-public](https://github.com/CR2-Wildfire-Health-Research/its-wildfire-ed-public) | Interrupted time series of emergency care at two public hospitals in Valparaíso and Viña del Mar (public DEIS data) | Report |
 
 ## Reports
 
@@ -46,7 +46,7 @@ All repositories follow the same layout:
 
 ## Data
 
-Healthcare records belong to the participating healthcare providers and contain confidential patient information, so they are never uploaded. Public data (air quality, meteorology, wildfire records) are included when a repository relies only on them, as in `arimax-wildfire-pm25`. Each `data/` folder has a `README.md` that describes the expected files and their sources.
+Healthcare records belong to the participating healthcare providers and contain confidential patient information, so they are never uploaded. Public data (air quality, meteorology, wildfire records, DEIS emergency care) are included when a repository relies only on them, as in `arimax-wildfire-pm25` and `its-wildfire-ed-public`. Each `data/` folder has a `README.md` that describes the expected files and their sources.
 
 ## Team
 
